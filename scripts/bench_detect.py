@@ -32,6 +32,7 @@ if args.device == 'cpu':
     def _limited(path, sess_options=None, providers=None, **kw):
         so = sess_options or ort.SessionOptions()
         so.intra_op_num_threads, so.inter_op_num_threads = args.threads, 1
+        so.add_session_config_entry('session.intra_op.allow_spinning', '0')
         return _IS(path, sess_options=so, providers=providers, **kw)
     ort.InferenceSession = _limited
 
