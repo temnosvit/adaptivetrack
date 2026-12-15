@@ -1,14 +1,20 @@
-# torch / torchvision ставимо окремо під CUDA 12.8 (RTX 50xx), див. README
-ultralytics>=8.3.0
-onnx>=1.16
-onnxslim
-onnxruntime>=1.19        # CPU-«edge» і INT8
-supervision==0.25.1      # ByteTrack
-motmetrics>=1.4          # MOTA / IDF1
+# torch==2.11.0+cu128 і torchvision==0.26.0+cu128 ставимо окремо:
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+ultralytics==8.4.182
+openvino==2026.4.1
+nncf==3.4.0
+onnx==1.23.2
+onnxslim==0.1.99
+onnxruntime-gpu==1.22.0
+supervision==0.25.1
+motmetrics==1.4.0
 huggingface_hub
 opencv-python
 numpy
 pandas
 matplotlib
 pillow
+psutil
 tqdm
+# лише для GPU-бенчмарку (TensorRT):
+# tensorrt-cu12==11.5.0.63
