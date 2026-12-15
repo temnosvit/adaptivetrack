@@ -20,7 +20,7 @@
 Між детекціями треки зсуваються з постійною швидкістю. Порядок рівнів обрано за абляцією
 (див. нижче і [docs/ADR-002.md](docs/ADR-002.md)).
 
-**Демо (зліва FIFO-черга, справа AdaptiveTrack, тротлінг ×6):** https://drive.google.com/file/d/1qFnL\_n2iucoB1keBRVEvipB\_83kVGPfg/view?usp=sharing
+**Демо (зліва FIFO-черга, справа AdaptiveTrack, тротлінг ×6):** https://drive.google.com/file/d/1qFnL_n2iucoB1keBRVEvipB_83kVGPfg/view?usp=sharing
 
 ## Головні результати
 
