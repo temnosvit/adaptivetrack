@@ -1,0 +1,14 @@
+# torch / torchvision ставимо окремо під CUDA 12.8 (RTX 50xx), див. README
+ultralytics>=8.3.0
+onnx>=1.16
+onnxslim
+onnxruntime>=1.19        # CPU-«edge» і INT8
+supervision==0.25.1      # ByteTrack
+motmetrics>=1.4          # MOTA / IDF1
+huggingface_hub
+opencv-python
+numpy
+pandas
+matplotlib
+pillow
+tqdm
