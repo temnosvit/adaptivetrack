@@ -1,0 +1,4 @@
+variant,device,mAP50,mAP50_95,pre_ms,infer_ms,post_ms,total_ms,fps,speedup
+PyTorch FP32,gpu,0.2965,0.1697,0.18,6.26,1.2,7.64,130.9,1.0
+TensorRT FP16,gpu,0.2973,0.1703,0.2,0.5,1.3,2.0,500.5,3.82
+TensorRT INT8,gpu,0.2873,0.1633,0.2,0.71,1.48,2.4,417.4,3.19

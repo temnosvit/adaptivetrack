@@ -1,0 +1,5 @@
+variant,device,mAP50,mAP50_95,pre_ms,infer_ms,post_ms,total_ms,fps,speedup
+PyTorch FP32,cpu,0.2965,0.1696,0.35,34.58,4.68,39.61,25.2,1.0
+ONNX Runtime FP32,cpu,0.2977,0.1708,0.71,105.35,22.9,128.95,7.8,0.31
+OpenVINO FP32,cpu,0.2977,0.1708,0.55,26.58,5.05,32.18,31.1,1.23
+OpenVINO INT8,cpu,0.2971,0.1697,0.54,11.05,4.86,16.45,60.8,2.41

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data' / 'VisDrone'
 URL = 'https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip'
 NAMES = ['pedestrian', 'people', 'bicycle', 'car', 'van',
-         'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
+         'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor', 'others']
 
 DATA.mkdir(parents=True, exist_ok=True)
 zp = DATA / 'VisDrone2019-DET-val.zip'
@@ -33,8 +33,8 @@ for ann in tqdm(sorted((src / 'annotations').glob('*.txt'))):
         if r[4] == '0':                      # ignored regions
             continue
         x, y, w, h = map(int, r[:4])
-        cls = int(r[5]) - 1                  # 1..10 -> 0..9, 11 «others» відкидаємо
-        if not 0 <= cls <= 9 or w <= 0 or h <= 0:
+        cls = int(r[5]) - 1  # 1..11 -> 0..10
+        if not 0 <= cls <= 10 or w <= 0 or h <= 0:
             continue
         lines.append(f'{cls} {(x + w/2)/W:.6f} {(y + h/2)/H:.6f} {w/W:.6f} {h/H:.6f}\n')
     (lbl_out / ann.name).write_text(''.join(lines))
